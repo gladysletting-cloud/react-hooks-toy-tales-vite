@@ -19,7 +19,7 @@ function ToyForm({onAddToy}) {
     })
       .then((response) => response.json())
       .then((data) => {
-        onAddToy(newToy);
+        onAddToy(data);
         setName("");
         setImage("");
       });
